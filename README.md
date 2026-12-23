@@ -75,3 +75,7 @@ the two analysis scripts on them, and the package versions. Both scripts also re
 Limits: one public checkpoint for each test, one run for each demonstration and start scene, and the authors' own
 demonstrations. The better demonstration was found by running all of them, not chosen in advance. The intervals resample the
 drawings or tasks, not the start scenes.
+
+## Licence
+
+MIT, for the code and the scores (see `LICENSE`). The models, data and simulators belong to their authors.
