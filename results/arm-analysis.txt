@@ -1,0 +1,17 @@
+runs 5000 complete tasks 10 of 10
+average success 77.7 authors' pairing 77.0
+better demonstration 80.9 points above average 3.2 [1.  5.9]
+worse demonstration 68.5 points -9.2 [-21.   -1.1]
+better without its most extreme task pick_up_the_black_bowl_from_table_center_and_place_it_on_the_cookie_box 2.3 points
+worse without its most extreme task pick_up_the_black_bowl_on_the_plate_and_place_it_in_the_black_bowl_on_the_table_center -4.0 points
+p that demonstrations are interchangeable, all tasks 0.0004997501249375312
+pick_up_the_black_bowl_from_table_center_and_place_it_on_the_cookie_box average 86.0 better 97.7 worse 66.3 p 0.0005 by demonstration [72, 86, 64, 96, 92, 76, 94, 98, 82, 100]
+pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate average 74.2 better 76.0 worse 71.7 p 0.1289 by demonstration [78, 82, 74, 66, 78, 78, 64, 66, 72, 84]
+pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_in_the_black_bowl_next_to_the_ramekin average 73.8 better 77.7 worse 75.4 p 0.2314 by demonstration [68, 74, 82, 70, 82, 72, 72, 76, 72, 70]
+pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_stove average 90.0 better 88.7 worse 90.1 p 0.5642 by demonstration [88, 92, 92, 92, 92, 88, 86, 92, 90, 88]
+pick_up_the_black_bowl_on_the_cookie_box_and_place_it_in_the_black_bowl_on_the_wooden_cabinet average 95.6 better 97.5 worse 96.9 p 0.3853 by demonstration [94, 96, 100, 100, 94, 92, 96, 98, 94, 92]
+pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_wooden_cabinet average 0.6 better 0.1 worse 0.6 p 1.0 by demonstration [2, 0, 0, 2, 2, 0, 0, 0, 0, 0]
+pick_up_the_black_bowl_on_the_plate_and_place_it_in_the_black_bowl_on_the_table_center average 81.2 better 90.3 worse 25.4 p 0.0005 by demonstration [90, 92, 82, 90, 26, 78, 92, 86, 94, 82]
+pick_up_the_black_bowl_on_the_plate_and_place_it_on_the_table_center average 79.8 better 84.0 worse 68.8 p 0.0005 by demonstration [74, 72, 90, 88, 62, 90, 68, 86, 84, 84]
+pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_ramekin average 98.6 better 98.8 worse 98.4 p 0.4428 by demonstration [96, 98, 100, 100, 98, 100, 100, 98, 96, 100]
+pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_between_the_plate_and_the_ramekin average 97.0 better 98.5 worse 91.1 p 0.003 by demonstration [96, 100, 88, 98, 96, 94, 100, 100, 100, 98]
