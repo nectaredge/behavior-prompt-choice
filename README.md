@@ -81,3 +81,7 @@ drawings or tasks, not the start scenes.
 ## Licence
 
 MIT, for the code and the scores (see `LICENSE`). The models, data and simulators belong to their authors.
+The demonstration drawings and arm recordings shown on the page (`docs/media/*-shown*`) come from the authors' datasets
+[drawanything_sim](https://huggingface.co/datasets/austinpatel/drawanything_sim) and
+[libero_gen_spatial_combination_hdf5](https://huggingface.co/datasets/austinpatel/libero_gen_spatial_combination_hdf5),
+MIT, Copyright (c) 2026 Austin Patel.
