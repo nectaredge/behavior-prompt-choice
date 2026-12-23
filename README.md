@@ -3,6 +3,8 @@
 We ran the public models of [What Enables In-Context Behavior Prompting for Manipulation?](https://arxiv.org/abs/2606.30457)
 with every demonstration on the same start scenes. The choice of demonstration changes the result.
 
+**[See the results as a page](https://nectaredge.github.io/behavior-prompt-choice/)**, with the drawings and the arm videos (`docs/`).
+
 | Test | Average demonstration | Better | Worse |
 | --- | --- | --- | --- |
 | DrawAnything-Sim, 43 unseen drawings: error in pixels, lower is better | 4.18 | 3.46 | 5.01 |
